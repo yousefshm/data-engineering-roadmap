@@ -4,7 +4,7 @@
 
 A practical roadmap for anyone starting out in data engineering, from the fundamentals to your first job. I put it together for the students of the **ALAI Club (AI & Data Science)** after my talk *"Introduction to Data Engineering"*, and it's open to anyone who finds it useful.
 
-> **Yousef Almotawea** — Data Analyst | Data Engineering | CDMP Associate | AWS Certified
+> **Yousef Almotawea** — Data Analyst | Data Engineering | CDMP Associate
 > [LinkedIn](https://www.linkedin.com/in/yousef-almotawea-cdmp-730003238) · [GitHub](https://github.com/yousefshm) · [yousef.click](https://yousef.click)
 
 ---
@@ -37,7 +37,7 @@ I didn't learn data engineering in the neat order this roadmap shows. Here's wha
 - **My main learning path was the IBM Data Engineering Professional Certificate:** 16 courses covering Python, relational databases, Linux and shell scripting, ETL with Airflow and Kafka, data warehousing, NoSQL and Spark. It took me through Stages 0–4 in one structured program. My notes and project work are in [IBM-Data-Engineering](https://github.com/yousefshm/IBM-Data-Engineering).
 - **I practiced Spark beyond the course** with a [PySpark ML pipeline](https://github.com/yousefshm/PySpark_ML_Pipeline) that predicts vehicle fuel efficiency.
 - **Then data management.** Studying DAMA-DMBOK for the CDMP Associate gave me the data quality and governance side (Stage 7).
-- **What I'm working on now:** hands-on cloud projects on AWS, with dbt next on my list.
+- **What I'm working on now:** preparing for the AWS Certified Cloud Practitioner exam and building hands-on projects on AWS, with dbt next on my list.
 
 > Not every resource in this roadmap is one I used myself. Some are ones I'd recommend to someone starting today.
 
@@ -169,7 +169,7 @@ Fundamentals → Databases & Modeling → ETL & Orchestration → Warehouses & d
 ### Foundational (optional for beginners)
 | Certification | Provider |
 |---|---|
-| AWS Certified Cloud Practitioner ✅ | Amazon Web Services |
+| AWS Certified Cloud Practitioner 🔄 | Amazon Web Services |
 | Microsoft Azure Data Fundamentals (DP-900) | Microsoft |
 | IBM Data Engineering Professional Certificate (on Coursera) ✅ | IBM |
 
@@ -188,7 +188,7 @@ Fundamentals → Databases & Modeling → ETL & Orchestration → Warehouses & d
 |---|---|
 | CDMP (Certified Data Management Professional) ✅ | DAMA International |
 
-✅ = certifications I hold
+✅ = certifications I hold · 🔄 = in progress
 
 ---
 
