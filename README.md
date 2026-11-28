@@ -28,6 +28,17 @@ A practical roadmap for anyone starting out in data engineering, from the fundam
 
 ---
 
+## 🧭 How I Followed This Path
+
+I'm a Computer Science graduate who moved from data analysis toward data engineering. Here's where this roadmap comes from:
+
+- **Stages 1–4:** Through the IBM Data Engineering Professional Certificate, I built a PostgreSQL star-schema warehouse, an Airflow ETL pipeline, and a PySpark workflow on Parquet.
+- **Stage 7:** As a CDMP Associate, I bring data quality and governance principles into what I build.
+- **Stage 5:** I hold the AWS Cloud Practitioner certification and I'm now building hands-on projects on AWS.
+- **Day to day:** As a Data Analyst, I work with search, web and campaign data for public-sector and retail clients.
+
+---
+
 ## 📌 Before You Start
 
 **What is data engineering?** Data engineers build the "pipes" that move data from its sources (apps, databases, files, APIs) into a reliable, well-organized home, such as a data warehouse or a data lake, so analysts, data scientists and AI models can use it.
