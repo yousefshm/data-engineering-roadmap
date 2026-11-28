@@ -11,6 +11,7 @@ A practical roadmap for anyone starting out in data engineering, from the fundam
 
 ## 📑 Contents
 
+- [My Own Path](#-my-own-path)
 - [Before You Start](#-before-you-start)
 - [Stage 0: The Fundamentals](#stage-0-the-fundamentals)
 - [Stage 1: Databases & Data Modeling](#stage-1-databases--data-modeling)
@@ -28,14 +29,17 @@ A practical roadmap for anyone starting out in data engineering, from the fundam
 
 ---
 
-## 🧭 How I Followed This Path
+## 🧭 My Own Path
 
-I'm a Computer Science graduate who moved from data analysis toward data engineering. Here's where this roadmap comes from:
+I didn't learn data engineering in the neat order this roadmap shows. Here's what my path actually looked like:
 
-- **Stages 1–4:** Through the IBM Data Engineering Professional Certificate, I built a PostgreSQL star-schema warehouse, an Airflow ETL pipeline, and a PySpark workflow on Parquet.
-- **Stage 7:** As a CDMP Associate, I bring data quality and governance principles into what I build.
-- **Stage 5:** I hold the AWS Cloud Practitioner certification and I'm now building hands-on projects on AWS.
-- **Day to day:** As a Data Analyst, I work with search, web and campaign data for public-sector and retail clients.
+- **Computer Science → Data Analyst → Data Engineering.** I graduated in Computer Science and started working as a Data Analyst in May 2025, with search, web and campaign data. Working with real data made me want to build the infrastructure behind it: databases, pipelines and processing.
+- **My main learning path was the IBM Data Engineering Professional Certificate:** 16 courses covering Python, relational databases, Linux and shell scripting, ETL with Airflow and Kafka, data warehousing, NoSQL and Spark. It took me through Stages 0–4 in one structured program. My notes and project work are in [IBM-Data-Engineering](https://github.com/yousefshm/IBM-Data-Engineering).
+- **I practiced Spark beyond the course** with a [PySpark ML pipeline](https://github.com/yousefshm/PySpark_ML_Pipeline) that predicts vehicle fuel efficiency.
+- **Then data management.** Studying DAMA-DMBOK for the CDMP Associate gave me the data quality and governance side (Stage 7).
+- **What I'm working on now:** hands-on cloud projects on AWS, with dbt next on my list.
+
+> Not every resource in this roadmap is one I used myself. Some are ones I'd recommend to someone starting today.
 
 ---
 
@@ -165,9 +169,9 @@ Fundamentals → Databases & Modeling → ETL & Orchestration → Warehouses & d
 ### Foundational (optional for beginners)
 | Certification | Provider |
 |---|---|
-| AWS Certified Cloud Practitioner | Amazon Web Services |
+| AWS Certified Cloud Practitioner ✅ | Amazon Web Services |
 | Microsoft Azure Data Fundamentals (DP-900) | Microsoft |
-| IBM Data Engineering Professional Certificate (on Coursera) | IBM |
+| IBM Data Engineering Professional Certificate (on Coursera) ✅ | IBM |
 
 ### Data Engineering (what the job market asks for)
 | Certification | Provider | Choose it if… |
@@ -182,7 +186,9 @@ Fundamentals → Databases & Modeling → ETL & Orchestration → Warehouses & d
 ### Data Management
 | Certification | Provider |
 |---|---|
-| CDMP (Certified Data Management Professional) | DAMA International |
+| CDMP (Certified Data Management Professional) ✅ | DAMA International |
+
+✅ = certifications I hold
 
 ---
 
